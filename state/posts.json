@@ -560,6 +560,42 @@
    "publishAt": "2026-12-07 03:00 Europe/Amsterdam",
    "attempts": 1,
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7823324&openWithPostUuid=-900225111071765838"
+  },
+  "2026-12-07-verse-mind-stayed-on-thee": {
+   "date": "2026-12-07",
+   "slot": "verse",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/still-waters-daily/releases/download/2026-12-07-verse-mind-stayed-on-thee/2026-12-07-verse-mind-stayed-on-thee.mp4",
+   "metricool": {
+    "social": 446246051,
+    "youtube": 446246059
+   },
+   "publishAt": "2026-12-07 13:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-07-loop-great-peace": {
+   "date": "2026-12-07",
+   "slot": "loop",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/still-waters-daily/releases/download/2026-12-07-loop-great-peace/2026-12-07-loop-great-peace.mp4",
+   "metricool": {
+    "social": 446246072,
+    "youtube": 446246081
+   },
+   "publishAt": "2026-12-07 18:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-07-evening-peace-beyond-understanding": {
+   "date": "2026-12-07",
+   "slot": "evening",
+   "status": "scheduled",
+   "release": "https://github.com/Hansieman-SM/still-waters-daily/releases/download/2026-12-07-evening-peace-beyond-understanding/2026-12-07-evening-peace-beyond-understanding.mp4",
+   "metricool": {
+    "social": 446246090,
+    "youtube": 446246097
+   },
+   "publishAt": "2026-12-08 02:00 Europe/Amsterdam",
+   "attempts": 0
   }
  }
 }
