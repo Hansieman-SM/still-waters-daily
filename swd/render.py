@@ -246,7 +246,7 @@ def render(script_path, outdir):
     mp4 = os.path.join(outdir, sid + '.mp4')
     nfr = int(round(total * FPS))
     ff = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
-                           '-i', wav, '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '48000',
+                           '-i', wav, '-af', 'loudnorm=I=-14:TP=-2:LRA=11,alimiter=limit=0.79:level=disabled', '-ar', '48000',
                            '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-profile:v', 'high',
                            '-movflags', '+faststart', '-c:a', 'aac', '-b:a', '192k', '-shortest', mp4], stdin=subprocess.PIPE)
     pill_t = vend + 0.15
