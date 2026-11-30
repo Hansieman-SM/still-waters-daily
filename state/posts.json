@@ -596,6 +596,30 @@
    },
    "publishAt": "2026-12-08 02:00 Europe/Amsterdam",
    "attempts": 0
+  },
+  "2026-12-08-verse-peace-with-god": {
+   "date": "2026-12-08",
+   "slot": "verse",
+   "status": "scheduled",
+   "release": "2026-12-08-verse-peace-with-god",
+   "metricool": {
+    "social": 447438311,
+    "youtube": 447438333
+   },
+   "publishAt": "2026-12-08 13:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-08-loop-lord-of-peace": {
+   "date": "2026-12-08",
+   "slot": "loop",
+   "status": "scheduled",
+   "release": "2026-12-08-loop-lord-of-peace",
+   "metricool": {
+    "social": 447438897,
+    "youtube": 447438918
+   },
+   "publishAt": "2026-12-08 18:00 Europe/Amsterdam",
+   "attempts": 0
   }
  }
 }
