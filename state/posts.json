@@ -620,6 +620,18 @@
    },
    "publishAt": "2026-12-08 18:00 Europe/Amsterdam",
    "attempts": 0
+  },
+  "2026-12-08-evening-peace-be-still": {
+   "date": "2026-12-08",
+   "slot": "evening",
+   "status": "scheduled",
+   "release": "2026-12-08-evening-peace-be-still",
+   "metricool": {
+    "social": 447440144,
+    "youtube": 447440153
+   },
+   "publishAt": "2026-12-09 02:00 Europe/Amsterdam",
+   "attempts": 0
   }
  }
 }
