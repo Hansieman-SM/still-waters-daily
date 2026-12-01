@@ -632,6 +632,42 @@
    },
    "publishAt": "2026-12-09 02:00 Europe/Amsterdam",
    "attempts": 0
+  },
+  "2026-12-09-verse-blessed-peacemakers": {
+   "date": "2026-12-09",
+   "slot": "verse",
+   "status": "scheduled",
+   "release": "2026-12-09-verse-blessed-peacemakers",
+   "metricool": {
+    "social": 449110981,
+    "youtube": 449110993
+   },
+   "publishAt": "2026-12-09 13:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-09-loop-live-peaceably": {
+   "date": "2026-12-09",
+   "slot": "loop",
+   "status": "scheduled",
+   "release": "2026-12-09-loop-live-peaceably",
+   "metricool": {
+    "social": 449111639,
+    "youtube": 449111667
+   },
+   "publishAt": "2026-12-09 18:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-09-evening-forgiving-one-another": {
+   "date": "2026-12-09",
+   "slot": "evening",
+   "status": "scheduled",
+   "release": "2026-12-09-evening-forgiving-one-another",
+   "metricool": {
+    "social": 449112222,
+    "youtube": 449112245
+   },
+   "publishAt": "2026-12-10 02:00 Europe/Amsterdam",
+   "attempts": 0
   }
  }
 }
