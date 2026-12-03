@@ -704,6 +704,30 @@
    },
    "publishAt": "2026-12-11 02:00 Europe/Amsterdam",
    "attempts": 0
+  },
+  "2026-12-11-verse-strength-and-peace": {
+   "date": "2026-12-11",
+   "slot": "verse",
+   "status": "scheduled",
+   "release": "2026-12-11-verse-strength-and-peace",
+   "metricool": {
+    "social": 452269118,
+    "youtube": 452269292
+   },
+   "publishAt": "2026-12-11 13:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-11-evening-rest-for-your-soul": {
+   "date": "2026-12-11",
+   "slot": "evening",
+   "status": "scheduled",
+   "release": "2026-12-11-evening-rest-for-your-soul",
+   "metricool": {
+    "social": 452269901,
+    "youtube": 452269921
+   },
+   "publishAt": "2026-12-12 02:00 Europe/Amsterdam",
+   "attempts": 0
   }
  }
 }
