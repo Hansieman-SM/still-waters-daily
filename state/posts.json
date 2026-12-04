@@ -408,7 +408,7 @@
   "2026-12-03-verse-god-with-us": {
    "date": "2026-12-03",
    "slot": "verse",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-03-verse-god-with-us",
    "metricool": {
     "social": 441475988,
@@ -420,7 +420,7 @@
   "2026-12-03-loop-he-is-near": {
    "date": "2026-12-03",
    "slot": "loop",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-03-loop-he-is-near",
    "metricool": {
     "social": 441476573,
@@ -432,7 +432,7 @@
   "2026-12-03-evening-he-is-with-you": {
    "date": "2026-12-03",
    "slot": "evening",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-03-evening-he-is-with-you",
    "metricool": {
     "social": 441476636,
@@ -739,6 +739,42 @@
     "youtube": 452270691
    },
    "publishAt": "2026-12-11 18:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-12-verse-heart-not-troubled": {
+   "date": "2026-12-12",
+   "slot": "verse",
+   "status": "scheduled",
+   "release": "2026-12-12-verse-heart-not-troubled",
+   "metricool": {
+    "social": 453844072,
+    "youtube": 453844097
+   },
+   "publishAt": "2026-12-12 13:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-12-loop-comforts-delight": {
+   "date": "2026-12-12",
+   "slot": "loop",
+   "status": "scheduled",
+   "release": "2026-12-12-loop-comforts-delight",
+   "metricool": {
+    "social": 453844528,
+    "youtube": 453844540
+   },
+   "publishAt": "2026-12-12 18:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-12-evening-trust-in-the-night": {
+   "date": "2026-12-12",
+   "slot": "evening",
+   "status": "scheduled",
+   "release": "2026-12-12-evening-trust-in-the-night",
+   "metricool": {
+    "social": 453844739,
+    "youtube": 453844754
+   },
+   "publishAt": "2026-12-13 02:00 Europe/Amsterdam",
    "attempts": 0
   }
  }
