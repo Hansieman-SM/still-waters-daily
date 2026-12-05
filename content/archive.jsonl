@@ -119,3 +119,6 @@
 {"date": "2026-12-12", "slot": "verse", "ref": "John 14:1", "hook": "Is your heart troubled today?", "title": "Let Not Your Heart Be Troubled", "id": "2026-12-12-verse-heart-not-troubled"}
 {"date": "2026-12-12", "slot": "loop", "ref": "Psalm 94:19", "hook": "Too many thoughts at once?", "title": "Thy Comforts Delight My Soul", "id": "2026-12-12-loop-comforts-delight"}
 {"date": "2026-12-12", "slot": "evening", "ref": "Psalm 56:3", "hook": "When fear comes at night", "title": "What Time I Am Afraid, I Will Trust in Thee", "id": "2026-12-12-evening-trust-in-the-night"}
+{"date": "2026-12-13", "slot": "verse", "ref": "Luke 1:46-47", "hook": "Has joy felt far away?", "title": "My Soul Doth Magnify the Lord", "id": "2026-12-13-verse-soul-magnifies"}
+{"date": "2026-12-13", "slot": "loop", "ref": "Isaiah 12:3", "hook": "Thirsty for real joy?", "title": "With Joy Shall Ye Draw Water", "id": "2026-12-13-loop-wells-of-joy"}
+{"date": "2026-12-13", "slot": "evening", "ref": "John 15:11", "hook": "When joy feels quiet tonight", "title": "That My Joy Might Remain in You", "id": "2026-12-13-evening-joy-remains"}

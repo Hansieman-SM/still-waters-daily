@@ -776,6 +776,42 @@
    },
    "publishAt": "2026-12-13 02:00 Europe/Amsterdam",
    "attempts": 0
+  },
+  "2026-12-13-verse-soul-magnifies": {
+   "date": "2026-12-13",
+   "slot": "verse",
+   "status": "scheduled",
+   "release": "2026-12-13-verse-soul-magnifies",
+   "metricool": {
+    "social": 455223459,
+    "youtube": 455223471
+   },
+   "publishAt": "2026-12-13 13:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-13-loop-wells-of-joy": {
+   "date": "2026-12-13",
+   "slot": "loop",
+   "status": "scheduled",
+   "release": "2026-12-13-loop-wells-of-joy",
+   "metricool": {
+    "social": 455223881,
+    "youtube": 455223895
+   },
+   "publishAt": "2026-12-13 18:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-13-evening-joy-remains": {
+   "date": "2026-12-13",
+   "slot": "evening",
+   "status": "scheduled",
+   "release": "2026-12-13-evening-joy-remains",
+   "metricool": {
+    "social": 455224128,
+    "youtube": 455224151
+   },
+   "publishAt": "2026-12-14 02:00 Europe/Amsterdam",
+   "attempts": 0
   }
  }
 }
