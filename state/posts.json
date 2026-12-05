@@ -444,7 +444,7 @@
   "2026-12-04-verse-light-of-the-world": {
    "date": "2026-12-04",
    "slot": "verse",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-04-verse-light-of-the-world",
    "metricool": {
     "social": 442874279,
@@ -456,7 +456,7 @@
   "2026-12-04-loop-lamp-unto-my-feet": {
    "date": "2026-12-04",
    "slot": "loop",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-04-loop-lamp-unto-my-feet",
    "metricool": {
     "social": 442874742,
@@ -468,7 +468,7 @@
   "2026-12-04-evening-let-your-light-shine": {
    "date": "2026-12-04",
    "slot": "evening",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-04-evening-let-your-light-shine",
    "metricool": {
     "social": 442875035,
@@ -811,6 +811,17 @@
     "youtube": 455224151
    },
    "publishAt": "2026-12-14 02:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-13-long-magnificat": {
+   "date": "2026-12-13",
+   "slot": "long",
+   "status": "scheduled",
+   "release": "2026-12-13-long-magnificat",
+   "metricool": {
+    "youtube": 455226976
+   },
+   "publishAt": "2026-12-14 03:00 Europe/Amsterdam",
    "attempts": 0
   }
  }
