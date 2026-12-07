@@ -516,7 +516,7 @@
   "2026-12-06-verse-prince-of-peace": {
    "date": "2026-12-06",
    "slot": "verse",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-06-verse-prince-of-peace",
    "metricool": {
     "social": 445291789,
@@ -528,7 +528,7 @@
   "2026-12-06-loop-perfect-peace": {
    "date": "2026-12-06",
    "slot": "loop",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-06-loop-perfect-peace",
    "metricool": {
     "social": 445291960,
@@ -540,7 +540,7 @@
   "2026-12-06-evening-peace-in-trouble": {
    "date": "2026-12-06",
    "slot": "evening",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-06-evening-peace-in-trouble",
    "metricool": {
     "social": 445292135,
@@ -552,7 +552,7 @@
   "2026-12-06-long-psalm-46": {
    "date": "2026-12-06",
    "slot": "long",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-06-long-psalm-46",
    "metricool": {
     "youtube": 445292316
@@ -858,6 +858,42 @@
     "youtube": 456218473
    },
    "publishAt": "2026-12-15 02:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-15-verse-path-of-life": {
+   "date": "2026-12-15",
+   "slot": "verse",
+   "status": "scheduled",
+   "release": "2026-12-15-verse-path-of-life",
+   "metricool": {
+    "social": 457451003,
+    "youtube": 457451016
+   },
+   "publishAt": "2026-12-15 13:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-15-loop-joy-no-man-taketh": {
+   "date": "2026-12-15",
+   "slot": "loop",
+   "status": "scheduled",
+   "release": "2026-12-15-loop-joy-no-man-taketh",
+   "metricool": {
+    "social": 457451342,
+    "youtube": 457451359
+   },
+   "publishAt": "2026-12-15 18:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-15-evening-rejoicing-in-hope": {
+   "date": "2026-12-15",
+   "slot": "evening",
+   "status": "scheduled",
+   "release": "2026-12-15-evening-rejoicing-in-hope",
+   "metricool": {
+    "social": 457451642,
+    "youtube": 457451665
+   },
+   "publishAt": "2026-12-16 02:00 Europe/Amsterdam",
    "attempts": 0
   }
  }
