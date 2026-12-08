@@ -564,7 +564,7 @@
   "2026-12-07-verse-mind-stayed-on-thee": {
    "date": "2026-12-07",
    "slot": "verse",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-07-verse-mind-stayed-on-thee",
    "metricool": {
     "social": 446246051,
@@ -576,7 +576,7 @@
   "2026-12-07-loop-great-peace": {
    "date": "2026-12-07",
    "slot": "loop",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-07-loop-great-peace",
    "metricool": {
     "social": 446246072,
@@ -588,7 +588,7 @@
   "2026-12-07-evening-peace-beyond-understanding": {
    "date": "2026-12-07",
    "slot": "evening",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-07-evening-peace-beyond-understanding",
    "metricool": {
     "social": 446246090,
@@ -894,6 +894,42 @@
     "youtube": 457451665
    },
    "publishAt": "2026-12-16 02:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-16-verse-be-it-unto-me": {
+   "date": "2026-12-16",
+   "slot": "verse",
+   "status": "scheduled",
+   "release": "2026-12-16-verse-be-it-unto-me",
+   "metricool": {
+    "social": 459060945,
+    "youtube": 459060967
+   },
+   "publishAt": "2026-12-16 13:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-16-loop-blessed-she-believed": {
+   "date": "2026-12-16",
+   "slot": "loop",
+   "status": "scheduled",
+   "release": "2026-12-16-loop-blessed-she-believed",
+   "metricool": {
+    "social": 459061418,
+    "youtube": 459061429
+   },
+   "publishAt": "2026-12-16 18:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-16-evening-commit-thy-works": {
+   "date": "2026-12-16",
+   "slot": "evening",
+   "status": "scheduled",
+   "release": "2026-12-16-evening-commit-thy-works",
+   "metricool": {
+    "social": 459061454,
+    "youtube": 459061470
+   },
+   "publishAt": "2026-12-17 02:00 Europe/Amsterdam",
    "attempts": 0
   }
  }
