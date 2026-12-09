@@ -3,7 +3,7 @@
   "2026-11-23-verse-give-thanks": {
    "date": "2026-11-23",
    "slot": "verse",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-11-23-verse-give-thanks",
    "metricool": {
     "social": 428986847,
@@ -16,7 +16,7 @@
   "2026-11-23-loop-give-thanks": {
    "date": "2026-11-23",
    "slot": "loop",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-11-23-loop-give-thanks",
    "metricool": {
     "social": 428987058,
@@ -29,7 +29,7 @@
   "2026-11-23-evening-give-thanks": {
    "date": "2026-11-23",
    "slot": "evening",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-11-23-evening-give-thanks",
    "metricool": {
     "social": 428987147,
@@ -42,7 +42,7 @@
   "2026-11-22-long-psalm-121": {
    "date": "2026-11-22",
    "slot": "long",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-11-22-long-psalm-121",
    "metricool": {
     "youtube": 429051169
@@ -66,7 +66,7 @@
   "2026-11-24-verse-every-good-gift": {
    "date": "2026-11-24",
    "slot": "verse",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-11-24-verse-every-good-gift",
    "metricool": {
     "social": 433833095,
@@ -79,7 +79,7 @@
   "2026-11-24-loop-every-good-gift": {
    "date": "2026-11-24",
    "slot": "loop",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-11-24-loop-every-good-gift",
    "metricool": {
     "social": 433833437,
@@ -92,7 +92,7 @@
   "2026-11-25-verse-thankful-heart": {
    "date": "2026-11-25",
    "slot": "verse",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-11-25-verse-thankful-heart",
    "metricool": {
     "social": 433833723,
@@ -105,7 +105,7 @@
   "2026-11-25-evening-thankful-heart": {
    "date": "2026-11-25",
    "slot": "evening",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-11-25-evening-thankful-heart",
    "metricool": {
     "social": 433833743,
@@ -118,7 +118,7 @@
   "2026-11-26-verse-thanksgiving-day": {
    "date": "2026-11-26",
    "slot": "verse",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-11-26-verse-thanksgiving-day",
    "metricool": {
     "social": 433834114,
@@ -131,7 +131,7 @@
   "2026-11-26-loop-thanksgiving-day": {
    "date": "2026-11-26",
    "slot": "loop",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-11-26-loop-thanksgiving-day",
    "metricool": {
     "social": 433834138,
@@ -144,7 +144,7 @@
   "2026-11-26-evening-thanksgiving-day": {
    "date": "2026-11-26",
    "slot": "evening",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-11-26-evening-thanksgiving-day",
    "metricool": {
     "social": 433834361,
@@ -157,7 +157,7 @@
   "2026-11-27-verse-contentment": {
    "date": "2026-11-27",
    "slot": "verse",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-11-27-verse-contentment",
    "metricool": {
     "social": 433834379,
@@ -170,7 +170,7 @@
   "2026-11-25-loop-thankful-heart": {
    "date": "2026-11-25",
    "slot": "loop",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-11-25-loop-thankful-heart",
    "metricool": {
     "social": 433835547,
@@ -183,7 +183,7 @@
   "2026-11-24-evening-every-good-gift": {
    "date": "2026-11-24",
    "slot": "evening",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-11-24-evening-every-good-gift",
    "metricool": {
     "social": 433982559,
@@ -196,7 +196,7 @@
   "2026-11-27-loop-contentment": {
    "date": "2026-11-27",
    "slot": "loop",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-11-27-loop-contentment",
    "metricool": {
     "social": 433982596,
@@ -209,7 +209,7 @@
   "2026-11-27-evening-contentment": {
    "date": "2026-11-27",
    "slot": "evening",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-11-27-evening-contentment",
    "metricool": {
     "social": 433982641,
@@ -222,7 +222,7 @@
   "2026-11-28-verse-rejoice": {
    "date": "2026-11-28",
    "slot": "verse",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-11-28-verse-rejoice",
    "metricool": {
     "social": 435329654,
@@ -235,7 +235,7 @@
   "2026-11-28-loop-rejoice": {
    "date": "2026-11-28",
    "slot": "loop",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-11-28-loop-rejoice",
    "metricool": {
     "social": 435330067,
@@ -600,7 +600,7 @@
   "2026-12-08-verse-peace-with-god": {
    "date": "2026-12-08",
    "slot": "verse",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-08-verse-peace-with-god",
    "metricool": {
     "social": 447438311,
@@ -612,7 +612,7 @@
   "2026-12-08-loop-lord-of-peace": {
    "date": "2026-12-08",
    "slot": "loop",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-08-loop-lord-of-peace",
    "metricool": {
     "social": 447438897,
@@ -624,7 +624,7 @@
   "2026-12-08-evening-peace-be-still": {
    "date": "2026-12-08",
    "slot": "evening",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-08-evening-peace-be-still",
    "metricool": {
     "social": 447440144,
@@ -930,6 +930,42 @@
     "youtube": 459061470
    },
    "publishAt": "2026-12-17 02:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-17-verse-nothing-impossible": {
+   "date": "2026-12-17",
+   "slot": "verse",
+   "status": "scheduled",
+   "release": "2026-12-17-verse-nothing-impossible",
+   "metricool": {
+    "social": 460557589,
+    "youtube": 460557604
+   },
+   "publishAt": "2026-12-17 13:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-17-loop-too-hard-for-me": {
+   "date": "2026-12-17",
+   "slot": "loop",
+   "status": "scheduled",
+   "release": "2026-12-17-loop-too-hard-for-me",
+   "metricool": {
+    "social": 460558053,
+    "youtube": 460558073
+   },
+   "publishAt": "2026-12-17 18:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-17-evening-all-things-possible": {
+   "date": "2026-12-17",
+   "slot": "evening",
+   "status": "scheduled",
+   "release": "2026-12-17-evening-all-things-possible",
+   "metricool": {
+    "social": 460558361,
+    "youtube": 460558375
+   },
+   "publishAt": "2026-12-18 02:00 Europe/Amsterdam",
    "attempts": 0
   }
  }
