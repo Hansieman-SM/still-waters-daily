@@ -636,7 +636,7 @@
   "2026-12-09-verse-blessed-peacemakers": {
    "date": "2026-12-09",
    "slot": "verse",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-09-verse-blessed-peacemakers",
    "metricool": {
     "social": 449110981,
@@ -648,7 +648,7 @@
   "2026-12-09-loop-live-peaceably": {
    "date": "2026-12-09",
    "slot": "loop",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-09-loop-live-peaceably",
    "metricool": {
     "social": 449111639,
@@ -660,7 +660,7 @@
   "2026-12-09-evening-forgiving-one-another": {
    "date": "2026-12-09",
    "slot": "evening",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-09-evening-forgiving-one-another",
    "metricool": {
     "social": 449112222,
@@ -966,6 +966,42 @@
     "youtube": 460558375
    },
    "publishAt": "2026-12-18 02:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-18-verse-joseph-fear-not": {
+   "date": "2026-12-18",
+   "slot": "verse",
+   "status": "scheduled",
+   "release": "2026-12-18-verse-joseph-fear-not",
+   "metricool": {
+    "social": 462125814,
+    "youtube": 462125833
+   },
+   "publishAt": "2026-12-18 13:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-18-loop-lean-not": {
+   "date": "2026-12-18",
+   "slot": "loop",
+   "status": "scheduled",
+   "release": "2026-12-18-loop-lean-not",
+   "metricool": {
+    "social": 462126261,
+    "youtube": 462126291
+   },
+   "publishAt": "2026-12-18 18:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-18-evening-things-not-seen": {
+   "date": "2026-12-18",
+   "slot": "evening",
+   "status": "scheduled",
+   "release": "2026-12-18-evening-things-not-seen",
+   "metricool": {
+    "social": 462126628,
+    "youtube": 462126646
+   },
+   "publishAt": "2026-12-19 02:00 Europe/Amsterdam",
    "attempts": 0
   }
  }
