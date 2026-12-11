@@ -672,7 +672,7 @@
   "2026-12-10-verse-peace-by-all-means": {
    "date": "2026-12-10",
    "slot": "verse",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-10-verse-peace-by-all-means",
    "metricool": {
     "social": 450704855,
@@ -684,7 +684,7 @@
   "2026-12-10-loop-ordain-peace": {
    "date": "2026-12-10",
    "slot": "loop",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-10-loop-ordain-peace",
    "metricool": {
     "social": 450705407,
@@ -696,7 +696,7 @@
   "2026-12-10-evening-lay-me-down": {
    "date": "2026-12-10",
    "slot": "evening",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-10-evening-lay-me-down",
    "metricool": {
     "social": 450705723,
@@ -1002,6 +1002,42 @@
     "youtube": 462126646
    },
    "publishAt": "2026-12-19 02:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-19-verse-word-made-flesh": {
+   "date": "2026-12-19",
+   "slot": "verse",
+   "status": "scheduled",
+   "release": "2026-12-19-verse-word-made-flesh",
+   "metricool": {
+    "social": 463660737,
+    "youtube": 463660747
+   },
+   "publishAt": "2026-12-19 13:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-19-loop-light-shineth": {
+   "date": "2026-12-19",
+   "slot": "loop",
+   "status": "scheduled",
+   "release": "2026-12-19-loop-light-shineth",
+   "metricool": {
+    "social": 463661141,
+    "youtube": 463661163
+   },
+   "publishAt": "2026-12-19 18:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-19-evening-touched-with-feeling": {
+   "date": "2026-12-19",
+   "slot": "evening",
+   "status": "scheduled",
+   "release": "2026-12-19-evening-touched-with-feeling",
+   "metricool": {
+    "social": 463661432,
+    "youtube": 463661445
+   },
+   "publishAt": "2026-12-20 02:00 Europe/Amsterdam",
    "attempts": 0
   }
  }
