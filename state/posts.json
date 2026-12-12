@@ -708,7 +708,7 @@
   "2026-12-11-verse-strength-and-peace": {
    "date": "2026-12-11",
    "slot": "verse",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-11-verse-strength-and-peace",
    "metricool": {
     "social": 452269118,
@@ -720,7 +720,7 @@
   "2026-12-11-evening-rest-for-your-soul": {
    "date": "2026-12-11",
    "slot": "evening",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-11-evening-rest-for-your-soul",
    "metricool": {
     "social": 452269901,
@@ -732,7 +732,7 @@
   "2026-12-11-loop-strength-and-song": {
    "date": "2026-12-11",
    "slot": "loop",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-11-loop-strength-and-song",
    "metricool": {
     "social": 452270676,
@@ -1049,6 +1049,42 @@
     "youtube": 463664263
    },
    "publishAt": "2026-12-21 03:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-20-verse-sent-his-son": {
+   "date": "2026-12-20",
+   "slot": "verse",
+   "status": "scheduled",
+   "release": "2026-12-20-verse-sent-his-son",
+   "metricool": {
+    "social": 465012324,
+    "youtube": 465012338
+   },
+   "publishAt": "2026-12-20 13:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-20-loop-love-passeth": {
+   "date": "2026-12-20",
+   "slot": "loop",
+   "status": "scheduled",
+   "release": "2026-12-20-loop-love-passeth",
+   "metricool": {
+    "social": 465012506,
+    "youtube": 465012515
+   },
+   "publishAt": "2026-12-20 18:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-20-evening-love-came-down": {
+   "date": "2026-12-20",
+   "slot": "evening",
+   "status": "scheduled",
+   "release": "2026-12-20-evening-love-came-down",
+   "metricool": {
+    "social": 465012635,
+    "youtube": 465012644
+   },
+   "publishAt": "2026-12-21 02:00 Europe/Amsterdam",
    "attempts": 0
   }
  }
