@@ -744,7 +744,7 @@
   "2026-12-12-verse-heart-not-troubled": {
    "date": "2026-12-12",
    "slot": "verse",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-12-verse-heart-not-troubled",
    "metricool": {
     "social": 453844072,
@@ -756,7 +756,7 @@
   "2026-12-12-loop-comforts-delight": {
    "date": "2026-12-12",
    "slot": "loop",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-12-loop-comforts-delight",
    "metricool": {
     "social": 453844528,
@@ -768,7 +768,7 @@
   "2026-12-12-evening-trust-in-the-night": {
    "date": "2026-12-12",
    "slot": "evening",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-12-evening-trust-in-the-night",
    "metricool": {
     "social": 453844739,
@@ -1085,6 +1085,42 @@
     "youtube": 465012644
    },
    "publishAt": "2026-12-21 02:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-21-verse-little-bethlehem": {
+   "date": "2026-12-21",
+   "slot": "verse",
+   "status": "scheduled",
+   "release": "2026-12-21-verse-little-bethlehem",
+   "metricool": {
+    "social": 466056848,
+    "youtube": 466056868
+   },
+   "publishAt": "2026-12-21 13:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-21-loop-bread-of-life": {
+   "date": "2026-12-21",
+   "slot": "loop",
+   "status": "scheduled",
+   "release": "2026-12-21-loop-bread-of-life",
+   "metricool": {
+    "social": 466057091,
+    "youtube": 466057106
+   },
+   "publishAt": "2026-12-21 18:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-21-evening-small-things": {
+   "date": "2026-12-21",
+   "slot": "evening",
+   "status": "scheduled",
+   "release": "2026-12-21-evening-small-things",
+   "metricool": {
+    "social": 466057257,
+    "youtube": 466057272
+   },
+   "publishAt": "2026-12-22 02:00 Europe/Amsterdam",
    "attempts": 0
   }
  }
