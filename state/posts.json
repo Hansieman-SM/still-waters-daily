@@ -780,7 +780,7 @@
   "2026-12-13-verse-soul-magnifies": {
    "date": "2026-12-13",
    "slot": "verse",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-13-verse-soul-magnifies",
    "metricool": {
     "social": 455223459,
@@ -792,7 +792,7 @@
   "2026-12-13-loop-wells-of-joy": {
    "date": "2026-12-13",
    "slot": "loop",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-13-loop-wells-of-joy",
    "metricool": {
     "social": 455223881,
@@ -804,7 +804,7 @@
   "2026-12-13-evening-joy-remains": {
    "date": "2026-12-13",
    "slot": "evening",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-13-evening-joy-remains",
    "metricool": {
     "social": 455224128,
@@ -816,7 +816,7 @@
   "2026-12-13-long-magnificat": {
    "date": "2026-12-13",
    "slot": "long",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-13-long-magnificat",
    "metricool": {
     "youtube": 455226976
@@ -1121,6 +1121,30 @@
     "youtube": 466057272
    },
    "publishAt": "2026-12-22 02:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-22-verse-no-room": {
+   "date": "2026-12-22",
+   "slot": "verse",
+   "status": "scheduled",
+   "release": "2026-12-22-verse-no-room",
+   "metricool": {
+    "social": 467371951,
+    "youtube": 467371981
+   },
+   "publishAt": "2026-12-22 13:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-22-evening-make-room": {
+   "date": "2026-12-22",
+   "slot": "evening",
+   "status": "scheduled",
+   "release": "2026-12-22-evening-make-room",
+   "metricool": {
+    "social": 467372363,
+    "youtube": 467372387
+   },
+   "publishAt": "2026-12-23 02:00 Europe/Amsterdam",
    "attempts": 0
   }
  }
