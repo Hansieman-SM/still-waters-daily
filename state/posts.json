@@ -1146,6 +1146,18 @@
    },
    "publishAt": "2026-12-23 02:00 Europe/Amsterdam",
    "attempts": 0
+  },
+  "2026-12-22-loop-form-of-a-servant": {
+   "date": "2026-12-22",
+   "slot": "loop",
+   "status": "scheduled",
+   "release": "2026-12-22-loop-form-of-a-servant",
+   "metricool": {
+    "social": 467373808,
+    "youtube": 467373831
+   },
+   "publishAt": "2026-12-22 18:00 Europe/Amsterdam",
+   "attempts": 0
   }
  }
 }
