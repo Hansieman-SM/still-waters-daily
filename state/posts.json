@@ -827,7 +827,7 @@
   "2026-12-14-verse-joy-in-the-morning": {
    "date": "2026-12-14",
    "slot": "verse",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-14-verse-joy-in-the-morning",
    "metricool": {
     "social": 456218058,
@@ -839,7 +839,7 @@
   "2026-12-14-loop-satisfy-us-early": {
    "date": "2026-12-14",
    "slot": "loop",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-14-loop-satisfy-us-early",
    "metricool": {
     "social": 456218291,
@@ -851,7 +851,7 @@
   "2026-12-14-evening-count-it-joy": {
    "date": "2026-12-14",
    "slot": "evening",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-14-evening-count-it-joy",
    "metricool": {
     "social": 456218460,
@@ -1157,6 +1157,42 @@
     "youtube": 467373831
    },
    "publishAt": "2026-12-22 18:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-23-verse-keeping-watch": {
+   "date": "2026-12-23",
+   "slot": "verse",
+   "status": "scheduled",
+   "release": "2026-12-23-verse-keeping-watch",
+   "metricool": {
+    "social": 469166244,
+    "youtube": 469166276
+   },
+   "publishAt": "2026-12-23 13:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-23-loop-came-with-haste": {
+   "date": "2026-12-23",
+   "slot": "loop",
+   "status": "scheduled",
+   "release": "2026-12-23-loop-came-with-haste",
+   "metricool": {
+    "social": 469166713,
+    "youtube": 469166754
+   },
+   "publishAt": "2026-12-23 18:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-23-evening-lifts-the-lowly": {
+   "date": "2026-12-23",
+   "slot": "evening",
+   "status": "scheduled",
+   "release": "2026-12-23-evening-lifts-the-lowly",
+   "metricool": {
+    "social": 469167067,
+    "youtube": 469167149
+   },
+   "publishAt": "2026-12-24 02:00 Europe/Amsterdam",
    "attempts": 0
   }
  }
