@@ -1194,6 +1194,17 @@
    },
    "publishAt": "2026-12-24 02:00 Europe/Amsterdam",
    "attempts": 0
+  },
+  "2026-12-23-long-luke-2": {
+   "date": "2026-12-23",
+   "slot": "long",
+   "status": "scheduled",
+   "release": "2026-12-23-long-luke-2",
+   "metricool": {
+    "youtube": 469172080
+   },
+   "publishAt": "2026-12-24 03:00 Europe/Amsterdam",
+   "attempts": 0
   }
  }
 }
