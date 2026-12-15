@@ -55,7 +55,7 @@ def passage(ref, max_verses=40):
 
 def passage_title(ref):
     p = passage(ref); a = p[0][0]; b = p[-1][0].split(':')[1]
-    return a if len(p) == 1 else (a.split(':')[0] if a.endswith(':1') and len(p) == len(passage(a.split(':')[0])) else f'{a}–{b}')
+    return a if len(p) == 1 else (a.split(':')[0] if a.endswith(':1') and len(p) == len(passage(a.split(':')[0], max_verses=10**6)) else f'{a}–{b}')
 
 
 def shown(ref):
