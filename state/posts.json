@@ -863,7 +863,7 @@
   "2026-12-15-verse-path-of-life": {
    "date": "2026-12-15",
    "slot": "verse",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-15-verse-path-of-life",
    "metricool": {
     "social": 457451003,
@@ -875,7 +875,7 @@
   "2026-12-15-loop-joy-no-man-taketh": {
    "date": "2026-12-15",
    "slot": "loop",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-15-loop-joy-no-man-taketh",
    "metricool": {
     "social": 457451342,
@@ -887,7 +887,7 @@
   "2026-12-15-evening-rejoicing-in-hope": {
    "date": "2026-12-15",
    "slot": "evening",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-15-evening-rejoicing-in-hope",
    "metricool": {
     "social": 457451642,
@@ -1204,6 +1204,42 @@
     "youtube": 469172080
    },
    "publishAt": "2026-12-24 03:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-24-verse-good-tidings": {
+   "date": "2026-12-24",
+   "slot": "verse",
+   "status": "scheduled",
+   "release": "2026-12-24-verse-good-tidings",
+   "metricool": {
+    "social": 470849574,
+    "youtube": 470849793
+   },
+   "publishAt": "2026-12-24 13:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-24-evening-holy-night": {
+   "date": "2026-12-24",
+   "slot": "evening",
+   "status": "scheduled",
+   "release": "2026-12-24-evening-holy-night",
+   "metricool": {
+    "social": 470849857,
+    "youtube": 470849955
+   },
+   "publishAt": "2026-12-25 02:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-24-loop-grace-appeared": {
+   "date": "2026-12-24",
+   "slot": "loop",
+   "status": "scheduled",
+   "release": "2026-12-24-loop-grace-appeared",
+   "metricool": {
+    "social": 470851587,
+    "youtube": 470851704
+   },
+   "publishAt": "2026-12-24 18:00 Europe/Amsterdam",
    "attempts": 0
   }
  }
