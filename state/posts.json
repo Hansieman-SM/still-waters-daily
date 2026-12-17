@@ -899,7 +899,7 @@
   "2026-12-16-verse-be-it-unto-me": {
    "date": "2026-12-16",
    "slot": "verse",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-16-verse-be-it-unto-me",
    "metricool": {
     "social": 459060945,
@@ -911,7 +911,7 @@
   "2026-12-16-loop-blessed-she-believed": {
    "date": "2026-12-16",
    "slot": "loop",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-16-loop-blessed-she-believed",
    "metricool": {
     "social": 459061418,
@@ -923,7 +923,7 @@
   "2026-12-16-evening-commit-thy-works": {
    "date": "2026-12-16",
    "slot": "evening",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-16-evening-commit-thy-works",
    "metricool": {
     "social": 459061454,
@@ -1240,6 +1240,42 @@
     "youtube": 470851704
    },
    "publishAt": "2026-12-24 18:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-25-loop-thy-light-is-come": {
+   "date": "2026-12-25",
+   "slot": "loop",
+   "status": "scheduled",
+   "release": "2026-12-25-loop-thy-light-is-come",
+   "metricool": {
+    "social": 472542870,
+    "youtube": 472543176
+   },
+   "publishAt": "2026-12-25 18:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-25-evening-exceeding-great-joy": {
+   "date": "2026-12-25",
+   "slot": "evening",
+   "status": "scheduled",
+   "release": "2026-12-25-evening-exceeding-great-joy",
+   "metricool": {
+    "social": 472543199,
+    "youtube": 472543212
+   },
+   "publishAt": "2026-12-26 02:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-25-verse-glory-in-the-highest": {
+   "date": "2026-12-25",
+   "slot": "verse",
+   "status": "scheduled",
+   "release": "2026-12-25-verse-glory-in-the-highest",
+   "metricool": {
+    "social": 472544852,
+    "youtube": 472544879
+   },
+   "publishAt": "2026-12-25 13:00 Europe/Amsterdam",
    "attempts": 0
   }
  }

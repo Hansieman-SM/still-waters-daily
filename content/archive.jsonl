@@ -155,3 +155,6 @@
 {"date": "2026-12-24", "slot": "verse", "ref": "Luke 2:10-11", "hook": "Waiting for some good news?", "title": "Good Tidings of Great Joy", "id": "2026-12-24-verse-good-tidings"}
 {"date": "2026-12-24", "slot": "loop", "ref": "Titus 2:11", "hook": "This is why He came", "title": "The Grace of God Hath Appeared", "id": "2026-12-24-loop-grace-appeared"}
 {"date": "2026-12-24", "slot": "evening", "ref": "Luke 2:19", "hook": "A quiet heart this holy night", "title": "Mary Kept All These Things in Her Heart", "id": "2026-12-24-evening-holy-night"}
+{"date": "2026-12-25", "slot": "verse", "ref": "Luke 2:14", "hook": "Longing for peace on earth?", "title": "Glory to God in the Highest", "id": "2026-12-25-verse-glory-in-the-highest"}
+{"date": "2026-12-25", "slot": "loop", "ref": "Isaiah 60:1", "hook": "Has your light felt dim?", "title": "Arise, Shine; for Thy Light Is Come", "id": "2026-12-25-loop-thy-light-is-come"}
+{"date": "2026-12-25", "slot": "evening", "ref": "Matthew 2:10-11", "hook": "When the festive day is over", "title": "They Rejoiced With Exceeding Great Joy", "id": "2026-12-25-evening-exceeding-great-joy"}
