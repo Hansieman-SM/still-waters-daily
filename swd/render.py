@@ -209,6 +209,8 @@ def render(script_path, outdir):
     voice, timings, vend = tts.narrate(parts_for(s), v['voice'], v['lang'], v['speed'], v['sentencePause'])
     loop = s['slot'] == 'loop'
     total = vend + (CFG['video']['loopOutroSeconds'] if loop else CFG['video']['outroSeconds'])
+    # very short verses (e.g. Luke 2:14): hold the subscribe end card a little longer so the video reaches the slot minimum
+    total = max(total, CFG['video']['limits'][s['slot']]['minSeconds'] + 0.6)
     mus, minfo = music.compose(total + 0.5, seed)
     mixd = music.mix(voice, mus, vend, total, loop)
     wav = os.path.join(outdir, sid + '.wav')
