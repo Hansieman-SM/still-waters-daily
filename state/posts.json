@@ -935,7 +935,7 @@
   "2026-12-17-verse-nothing-impossible": {
    "date": "2026-12-17",
    "slot": "verse",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-17-verse-nothing-impossible",
    "metricool": {
     "social": 460557589,
@@ -947,7 +947,7 @@
   "2026-12-17-loop-too-hard-for-me": {
    "date": "2026-12-17",
    "slot": "loop",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-17-loop-too-hard-for-me",
    "metricool": {
     "social": 460558053,
@@ -959,7 +959,7 @@
   "2026-12-17-evening-all-things-possible": {
    "date": "2026-12-17",
    "slot": "evening",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-17-evening-all-things-possible",
    "metricool": {
     "social": 460558361,
