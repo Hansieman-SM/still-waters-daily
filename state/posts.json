@@ -1313,6 +1313,17 @@
    },
    "publishAt": "2026-12-27 02:00 Europe/Amsterdam",
    "attempts": 0
+  },
+  "2026-12-27-long-john-1": {
+   "date": "2026-12-27",
+   "slot": "long",
+   "status": "scheduled",
+   "release": "2026-12-27-long-john-1",
+   "metricool": {
+    "youtube": 474204191
+   },
+   "publishAt": "2026-12-28 03:00 Europe/Amsterdam",
+   "attempts": 0
   }
  }
 }
