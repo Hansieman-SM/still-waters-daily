@@ -1277,6 +1277,42 @@
    },
    "publishAt": "2026-12-25 13:00 Europe/Amsterdam",
    "attempts": 0
+  },
+  "2026-12-26-verse-gift-of-god": {
+   "date": "2026-12-26",
+   "slot": "verse",
+   "status": "scheduled",
+   "release": "2026-12-26-verse-gift-of-god",
+   "metricool": {
+    "social": 474184931,
+    "youtube": 474184952
+   },
+   "publishAt": "2026-12-26 13:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-26-loop-grace-for-grace": {
+   "date": "2026-12-26",
+   "slot": "loop",
+   "status": "scheduled",
+   "release": "2026-12-26-loop-grace-for-grace",
+   "metricool": {
+    "social": 474184972,
+    "youtube": 474184993
+   },
+   "publishAt": "2026-12-26 18:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-26-evening-unspeakable-gift": {
+   "date": "2026-12-26",
+   "slot": "evening",
+   "status": "scheduled",
+   "release": "2026-12-26-evening-unspeakable-gift",
+   "metricool": {
+    "social": 474185010,
+    "youtube": 474185018
+   },
+   "publishAt": "2026-12-27 02:00 Europe/Amsterdam",
+   "attempts": 0
   }
  }
 }
