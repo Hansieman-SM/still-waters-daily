@@ -88,7 +88,7 @@ def assemble(bg_mp4, wav, ass_path, total, out_mp4, fontsdir, overlay_png=None, 
     vf = (f'[0:v][1:v]overlay={overlay_xy[0]}:{overlay_xy[1]}[b];[b]' if overlay_png else '[0:v]') + \
          f"subtitles='{ass_path}':fontsdir='{fdir}'[v]"
     cmd = ['ffmpeg', '-v', 'error', '-y', *inputs, '-filter_complex', vf, '-map', '[v]', '-map', f'{ai}:a',
-           '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11', '-ar', '48000', '-t', f'{total:.2f}', '-r', str(FPS),
+           '-af', 'loudnorm=I=-16:TP=-2:LRA=11,aresample=48000,alimiter=limit=0.79:level=disabled', '-ar', '48000', '-t', f'{total:.2f}', '-r', str(FPS),
            '-c:v', 'libx264', '-preset', 'veryfast', '-crf', str(crf), '-pix_fmt', 'yuv420p', '-g', str(FPS * 4),
            '-movflags', '+faststart', '-c:a', 'aac', '-b:a', '160k', out_mp4]
     r = subprocess.run(cmd)
