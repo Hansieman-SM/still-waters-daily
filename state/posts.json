@@ -1396,6 +1396,42 @@
    },
    "publishAt": "2026-12-28 13:00 Europe/Amsterdam",
    "attempts": 0
+  },
+  "2026-12-29-verse-good-work": {
+   "date": "2026-12-29",
+   "slot": "verse",
+   "status": "scheduled",
+   "release": "2026-12-29-verse-good-work",
+   "metricool": {
+    "social": 478199680,
+    "youtube": 478200155
+   },
+   "publishAt": "2026-12-29 13:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-29-loop-faithful-is-he": {
+   "date": "2026-12-29",
+   "slot": "loop",
+   "status": "scheduled",
+   "release": "2026-12-29-loop-faithful-is-he",
+   "metricool": {
+    "social": 478200194,
+    "youtube": 478200231
+   },
+   "publishAt": "2026-12-29 18:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-29-evening-still-being-made-whole": {
+   "date": "2026-12-29",
+   "slot": "evening",
+   "status": "scheduled",
+   "release": "2026-12-29-evening-still-being-made-whole",
+   "metricool": {
+    "social": 478200281,
+    "youtube": 478200312
+   },
+   "publishAt": "2026-12-30 02:00 Europe/Amsterdam",
+   "attempts": 0
   }
  }
 }
