@@ -1090,7 +1090,7 @@
   "2026-12-21-verse-little-bethlehem": {
    "date": "2026-12-21",
    "slot": "verse",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-21-verse-little-bethlehem",
    "metricool": {
     "social": 466056848,
@@ -1102,7 +1102,7 @@
   "2026-12-21-loop-bread-of-life": {
    "date": "2026-12-21",
    "slot": "loop",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-21-loop-bread-of-life",
    "metricool": {
     "social": 466057091,
@@ -1114,7 +1114,7 @@
   "2026-12-21-evening-small-things": {
    "date": "2026-12-21",
    "slot": "evening",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-21-evening-small-things",
    "metricool": {
     "social": 466057257,
@@ -1431,6 +1431,42 @@
     "youtube": 478200312
    },
    "publishAt": "2026-12-30 02:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-30-verse-press-toward-the-mark": {
+   "date": "2026-12-30",
+   "slot": "verse",
+   "status": "scheduled",
+   "release": "2026-12-30-verse-press-toward-the-mark",
+   "metricool": {
+    "social": 480113717,
+    "youtube": 480113742
+   },
+   "publishAt": "2026-12-30 13:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-30-loop-faint-not": {
+   "date": "2026-12-30",
+   "slot": "loop",
+   "status": "scheduled",
+   "release": "2026-12-30-loop-faint-not",
+   "metricool": {
+    "social": 480114202,
+    "youtube": 480114226
+   },
+   "publishAt": "2026-12-30 18:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-30-evening-letting-go-of-this-year": {
+   "date": "2026-12-30",
+   "slot": "evening",
+   "status": "scheduled",
+   "release": "2026-12-30-evening-letting-go-of-this-year",
+   "metricool": {
+    "social": 480114249,
+    "youtube": 480114271
+   },
+   "publishAt": "2026-12-31 02:00 Europe/Amsterdam",
    "attempts": 0
   }
  }
