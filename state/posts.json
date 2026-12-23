@@ -1126,7 +1126,7 @@
   "2026-12-22-verse-no-room": {
    "date": "2026-12-22",
    "slot": "verse",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-22-verse-no-room",
    "metricool": {
     "social": 467371951,
@@ -1138,7 +1138,7 @@
   "2026-12-22-evening-make-room": {
    "date": "2026-12-22",
    "slot": "evening",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-22-evening-make-room",
    "metricool": {
     "social": 467372363,
@@ -1150,7 +1150,7 @@
   "2026-12-22-loop-form-of-a-servant": {
    "date": "2026-12-22",
    "slot": "loop",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-22-loop-form-of-a-servant",
    "metricool": {
     "social": 467373808,
@@ -1467,6 +1467,42 @@
     "youtube": 480114271
    },
    "publishAt": "2026-12-31 02:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-31-verse-number-our-days": {
+   "date": "2026-12-31",
+   "slot": "verse",
+   "status": "scheduled",
+   "release": "2026-12-31-verse-number-our-days",
+   "metricool": {
+    "social": 482056063,
+    "youtube": 482056083
+   },
+   "publishAt": "2026-12-31 13:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-31-loop-going-out-coming-in": {
+   "date": "2026-12-31",
+   "slot": "loop",
+   "status": "scheduled",
+   "release": "2026-12-31-loop-going-out-coming-in",
+   "metricool": {
+    "social": 482056642,
+    "youtube": 482056662
+   },
+   "publishAt": "2026-12-31 18:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2026-12-31-evening-my-times-in-his-hand": {
+   "date": "2026-12-31",
+   "slot": "evening",
+   "status": "scheduled",
+   "release": "2026-12-31-evening-my-times-in-his-hand",
+   "metricool": {
+    "social": 482057132,
+    "youtube": 482057158
+   },
+   "publishAt": "2027-01-01 02:00 Europe/Amsterdam",
    "attempts": 0
   }
  }

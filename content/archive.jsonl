@@ -173,3 +173,6 @@
 {"date": "2026-12-30", "slot": "verse", "ref": "Philippians 3:13-14", "hook": "Still carrying last year?", "title": "I Press Toward the Mark", "id": "2026-12-30-verse-press-toward-the-mark"}
 {"date": "2026-12-30", "slot": "loop", "ref": "Galatians 6:9", "hook": "Tired of doing good?", "title": "Let Us Not Be Weary in Well Doing", "id": "2026-12-30-loop-faint-not"}
 {"date": "2026-12-30", "slot": "evening", "ref": "Isaiah 43:18", "hook": "Ready to set this year down?", "title": "Remember Ye Not the Former Things", "id": "2026-12-30-evening-letting-go-of-this-year"}
+{"date": "2026-12-31", "slot": "verse", "ref": "Psalm 90:12", "hook": "Where did this year go?", "title": "Teach Us to Number Our Days", "id": "2026-12-31-verse-number-our-days"}
+{"date": "2026-12-31", "slot": "loop", "ref": "Psalm 121:8", "hook": "Stepping into a new year?", "title": "The Lord Shall Preserve Thy Going Out", "id": "2026-12-31-loop-going-out-coming-in"}
+{"date": "2026-12-31", "slot": "evening", "ref": "Psalm 31:15", "hook": "Unsure what next year holds?", "title": "My Times Are in Thy Hand", "id": "2026-12-31-evening-my-times-in-his-hand"}
