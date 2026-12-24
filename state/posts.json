@@ -1162,7 +1162,7 @@
   "2026-12-23-verse-keeping-watch": {
    "date": "2026-12-23",
    "slot": "verse",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-23-verse-keeping-watch",
    "metricool": {
     "social": 469166244,
@@ -1174,7 +1174,7 @@
   "2026-12-23-loop-came-with-haste": {
    "date": "2026-12-23",
    "slot": "loop",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-23-loop-came-with-haste",
    "metricool": {
     "social": 469166713,
@@ -1186,7 +1186,7 @@
   "2026-12-23-evening-lifts-the-lowly": {
    "date": "2026-12-23",
    "slot": "evening",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-23-evening-lifts-the-lowly",
    "metricool": {
     "social": 469167067,
@@ -1198,13 +1198,18 @@
   "2026-12-23-long-luke-2": {
    "date": "2026-12-23",
    "slot": "long",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-23-long-luke-2",
    "metricool": {
+    "youtube": 483662342
+   },
+   "publishAt": "2026-12-24 10:00 Europe/Amsterdam",
+   "attempts": 0,
+   "previousMetricoolIds": {
     "youtube": 469172080
    },
-   "publishAt": "2026-12-24 03:00 Europe/Amsterdam",
-   "attempts": 0
+   "youtubeUrl": "https://www.youtube.com/watch?v=2XzMUMkT9rk",
+   "note": "Original 03:00 post replaced outside the daily run (new post created 24 Dec 05:46, published 10:00)."
   },
   "2026-12-24-verse-good-tidings": {
    "date": "2026-12-24",
@@ -1503,6 +1508,30 @@
     "youtube": 482057158
    },
    "publishAt": "2027-01-01 02:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2027-01-01-verse-a-new-thing": {
+   "date": "2027-01-01",
+   "slot": "verse",
+   "status": "scheduled",
+   "release": "2027-01-01-verse-a-new-thing",
+   "metricool": {
+    "social": 483941599,
+    "youtube": 483941733
+   },
+   "publishAt": "2027-01-01 13:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2027-01-01-evening-all-things-new": {
+   "date": "2027-01-01",
+   "slot": "evening",
+   "status": "scheduled",
+   "release": "2027-01-01-evening-all-things-new",
+   "metricool": {
+    "social": 483942020,
+    "youtube": 483942030
+   },
+   "publishAt": "2027-01-02 02:00 Europe/Amsterdam",
    "attempts": 0
   }
  }

@@ -176,3 +176,5 @@
 {"date": "2026-12-31", "slot": "verse", "ref": "Psalm 90:12", "hook": "Where did this year go?", "title": "Teach Us to Number Our Days", "id": "2026-12-31-verse-number-our-days"}
 {"date": "2026-12-31", "slot": "loop", "ref": "Psalm 121:8", "hook": "Stepping into a new year?", "title": "The Lord Shall Preserve Thy Going Out", "id": "2026-12-31-loop-going-out-coming-in"}
 {"date": "2026-12-31", "slot": "evening", "ref": "Psalm 31:15", "hook": "Unsure what next year holds?", "title": "My Times Are in Thy Hand", "id": "2026-12-31-evening-my-times-in-his-hand"}
+{"date": "2027-01-01", "slot": "verse", "ref": "Isaiah 43:19", "hook": "Longing for a fresh start?", "title": "Behold, I Will Do a New Thing", "id": "2027-01-01-verse-a-new-thing"}
+{"date": "2027-01-01", "slot": "evening", "ref": "2 Corinthians 5:17", "hook": "Can you really start over?", "title": "Behold, All Things Are Become New", "id": "2027-01-01-evening-all-things-new"}
