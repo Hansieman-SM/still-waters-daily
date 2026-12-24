@@ -1533,6 +1533,29 @@
    },
    "publishAt": "2027-01-02 02:00 Europe/Amsterdam",
    "attempts": 0
+  },
+  "2027-01-01-loop-new-every-morning": {
+   "date": "2027-01-01",
+   "slot": "loop",
+   "status": "scheduled",
+   "release": "2027-01-01-loop-new-every-morning",
+   "metricool": {
+    "social": 483946980,
+    "youtube": 483946993
+   },
+   "publishAt": "2027-01-01 18:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2027-01-03-long-psalm-139": {
+   "date": "2027-01-03",
+   "slot": "long",
+   "status": "scheduled",
+   "release": "2027-01-03-long-psalm-139",
+   "metricool": {
+    "youtube": 483947098
+   },
+   "publishAt": "2027-01-04 03:00 Europe/Amsterdam",
+   "attempts": 0
   }
  }
 }
