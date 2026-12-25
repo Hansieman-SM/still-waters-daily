@@ -1556,6 +1556,42 @@
    },
    "publishAt": "2027-01-04 03:00 Europe/Amsterdam",
    "attempts": 0
+  },
+  "2027-01-02-verse-crownest-the-year": {
+   "date": "2027-01-02",
+   "slot": "verse",
+   "status": "scheduled",
+   "release": "2027-01-02-verse-crownest-the-year",
+   "metricool": {
+    "social": 485355265,
+    "youtube": 485355278
+   },
+   "publishAt": "2027-01-02 13:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2027-01-02-loop-goodness-and-mercy": {
+   "date": "2027-01-02",
+   "slot": "loop",
+   "status": "scheduled",
+   "release": "2027-01-02-loop-goodness-and-mercy",
+   "metricool": {
+    "social": 485355492,
+    "youtube": 485355502
+   },
+   "publishAt": "2027-01-02 18:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2027-01-02-evening-guide-thee-with-mine-eye": {
+   "date": "2027-01-02",
+   "slot": "evening",
+   "status": "scheduled",
+   "release": "2027-01-02-evening-guide-thee-with-mine-eye",
+   "metricool": {
+    "social": 485355693,
+    "youtube": 485355699
+   },
+   "publishAt": "2027-01-03 02:00 Europe/Amsterdam",
+   "attempts": 0
   }
  }
 }

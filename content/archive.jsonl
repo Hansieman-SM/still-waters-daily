@@ -179,3 +179,6 @@
 {"date": "2027-01-01", "slot": "verse", "ref": "Isaiah 43:19", "hook": "Longing for a fresh start?", "title": "Behold, I Will Do a New Thing", "id": "2027-01-01-verse-a-new-thing"}
 {"date": "2027-01-01", "slot": "evening", "ref": "2 Corinthians 5:17", "hook": "Can you really start over?", "title": "Behold, All Things Are Become New", "id": "2027-01-01-evening-all-things-new"}
 {"date": "2027-01-01", "slot": "loop", "ref": "Lamentations 3:23", "hook": "Need new mercy today?", "title": "They Are New Every Morning", "id": "2027-01-01-loop-new-every-morning"}
+{"date": "2027-01-02", "slot": "verse", "ref": "Psalm 65:11", "hook": "What will crown this year?", "title": "Thou Crownest the Year With Thy Goodness", "id": "2027-01-02-verse-crownest-the-year"}
+{"date": "2027-01-02", "slot": "loop", "ref": "Psalm 23:6", "hook": "Who walks behind you?", "title": "Surely Goodness and Mercy Shall Follow Me", "id": "2027-01-02-loop-goodness-and-mercy"}
+{"date": "2027-01-02", "slot": "evening", "ref": "Psalm 32:8", "hook": "Unsure of the road ahead?", "title": "I Will Guide Thee With Mine Eye", "id": "2027-01-02-evening-guide-thee-with-mine-eye"}
