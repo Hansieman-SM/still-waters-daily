@@ -1214,7 +1214,7 @@
   "2026-12-24-verse-good-tidings": {
    "date": "2026-12-24",
    "slot": "verse",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-24-verse-good-tidings",
    "metricool": {
     "social": 470849574,
@@ -1226,7 +1226,7 @@
   "2026-12-24-evening-holy-night": {
    "date": "2026-12-24",
    "slot": "evening",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-24-evening-holy-night",
    "metricool": {
     "social": 470849857,
@@ -1238,7 +1238,7 @@
   "2026-12-24-loop-grace-appeared": {
    "date": "2026-12-24",
    "slot": "loop",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-24-loop-grace-appeared",
    "metricool": {
     "social": 470851587,
