@@ -182,3 +182,6 @@
 {"date": "2027-01-02", "slot": "verse", "ref": "Psalm 65:11", "hook": "What will crown this year?", "title": "Thou Crownest the Year With Thy Goodness", "id": "2027-01-02-verse-crownest-the-year"}
 {"date": "2027-01-02", "slot": "loop", "ref": "Psalm 23:6", "hook": "Who walks behind you?", "title": "Surely Goodness and Mercy Shall Follow Me", "id": "2027-01-02-loop-goodness-and-mercy"}
 {"date": "2027-01-02", "slot": "evening", "ref": "Psalm 32:8", "hook": "Unsure of the road ahead?", "title": "I Will Guide Thee With Mine Eye", "id": "2027-01-02-evening-guide-thee-with-mine-eye"}
+{"date": "2027-01-03", "slot": "verse", "ref": "Proverbs 16:9", "hook": "Making plans for this year?", "title": "The Lord Directeth His Steps", "id": "2027-01-03-verse-directeth-his-steps"}
+{"date": "2027-01-03", "slot": "loop", "ref": "Psalm 37:23", "hook": "Every step is in His care", "title": "The Steps of a Good Man Are Ordered by the Lord", "id": "2027-01-03-loop-steps-ordered"}
+{"date": "2027-01-03", "slot": "evening", "ref": "Deuteronomy 31:8", "hook": "Afraid of what tomorrow holds?", "title": "He It Is That Doth Go Before Thee", "id": "2027-01-03-evening-goes-before-thee"}
