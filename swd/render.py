@@ -206,7 +206,15 @@ def render(script_path, outdir):
     seed = s.get('seed') or int(hashlib.sha1(sid.encode()).hexdigest()[:8], 16)
     rng = np.random.default_rng(seed)
     v = CFG['voice']
-    voice, timings, vend = tts.narrate(parts_for(s), v['voice'], v['lang'], v['speed'], v['sentencePause'])
+    parts = parts_for(s)
+    voice, timings, vend = tts.narrate(parts, v['voice'], v['lang'], v['speed'], v['sentencePause'])
+    # very short verses (e.g. 2 Corinthians 5:7, 8 words): the slot minimum would leave a silent tail longer than QC allows,
+    # so the verse is read a second time after a gentle pause (the on-screen text stays lit; Layout only uses the first reading)
+    outro = CFG['video']['loopOutroSeconds'] if s['slot'] == 'loop' else CFG['video']['outroSeconds']
+    if s['slot'] != 'evening' and max(vend + outro, CFG['video']['limits'][s['slot']]['minSeconds'] + 0.6) - vend > 3.3:
+        parts[-1]['gap'] = 0.9
+        parts.append({'text': parts[-1]['text']})
+        voice, timings, vend = tts.narrate(parts, v['voice'], v['lang'], v['speed'], v['sentencePause'])
     loop = s['slot'] == 'loop'
     total = vend + (CFG['video']['loopOutroSeconds'] if loop else CFG['video']['outroSeconds'])
     # very short verses (e.g. Luke 2:14): hold the subscribe end card a little longer so the video reaches the slot minimum
