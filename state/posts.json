@@ -1286,7 +1286,7 @@
   "2026-12-26-verse-gift-of-god": {
    "date": "2026-12-26",
    "slot": "verse",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-26-verse-gift-of-god",
    "metricool": {
     "social": 474184931,
@@ -1298,7 +1298,7 @@
   "2026-12-26-loop-grace-for-grace": {
    "date": "2026-12-26",
    "slot": "loop",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-26-loop-grace-for-grace",
    "metricool": {
     "social": 474184972,
@@ -1310,7 +1310,7 @@
   "2026-12-26-evening-unspeakable-gift": {
    "date": "2026-12-26",
    "slot": "evening",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-26-evening-unspeakable-gift",
    "metricool": {
     "social": 474185010,
@@ -1627,6 +1627,42 @@
     "youtube": 486551139
    },
    "publishAt": "2027-01-04 02:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2027-01-04-verse-walk-by-faith": {
+   "date": "2027-01-04",
+   "slot": "verse",
+   "status": "scheduled",
+   "release": "2027-01-04-verse-walk-by-faith",
+   "metricool": {
+    "social": 487961109,
+    "youtube": 487961125
+   },
+   "publishAt": "2027-01-04 13:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2027-01-04-loop-have-faith-in-god": {
+   "date": "2027-01-04",
+   "slot": "loop",
+   "status": "scheduled",
+   "release": "2027-01-04-loop-have-faith-in-god",
+   "metricool": {
+    "social": 487961495,
+    "youtube": 487961521
+   },
+   "publishAt": "2027-01-04 18:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2027-01-04-evening-mustard-seed": {
+   "date": "2027-01-04",
+   "slot": "evening",
+   "status": "scheduled",
+   "release": "2027-01-04-evening-mustard-seed",
+   "metricool": {
+    "social": 487961539,
+    "youtube": 487961557
+   },
+   "publishAt": "2027-01-05 02:00 Europe/Amsterdam",
    "attempts": 0
   }
  }
