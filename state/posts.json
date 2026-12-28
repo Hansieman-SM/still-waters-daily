@@ -1322,7 +1322,7 @@
   "2026-12-27-long-john-1": {
    "date": "2026-12-27",
    "slot": "long",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-27-long-john-1",
    "metricool": {
     "youtube": 474204191
@@ -1333,7 +1333,7 @@
   "2026-12-27-verse-seen-thy-salvation": {
    "date": "2026-12-27",
    "slot": "verse",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-27-verse-seen-thy-salvation",
    "metricool": {
     "social": 475674780,
@@ -1345,7 +1345,7 @@
   "2026-12-27-loop-return-unto-thy-rest": {
    "date": "2026-12-27",
    "slot": "loop",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-27-loop-return-unto-thy-rest",
    "metricool": {
     "social": 475674824,
@@ -1357,7 +1357,7 @@
   "2026-12-27-evening-fulness-of-the-time": {
    "date": "2026-12-27",
    "slot": "evening",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-27-evening-fulness-of-the-time",
    "metricool": {
     "social": 475674857,
@@ -1663,6 +1663,42 @@
     "youtube": 487961557
    },
    "publishAt": "2027-01-05 02:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2027-01-05-verse-diligently-seek-him": {
+   "date": "2027-01-05",
+   "slot": "verse",
+   "status": "scheduled",
+   "release": "2027-01-05-verse-diligently-seek-him",
+   "metricool": {
+    "social": 489629400,
+    "youtube": 489629447
+   },
+   "publishAt": "2027-01-05 13:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2027-01-05-loop-hope-in-his-mercy": {
+   "date": "2027-01-05",
+   "slot": "loop",
+   "status": "scheduled",
+   "release": "2027-01-05-loop-hope-in-his-mercy",
+   "metricool": {
+    "social": 489629500,
+    "youtube": 489629533
+   },
+   "publishAt": "2027-01-05 18:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2027-01-05-evening-seek-and-find": {
+   "date": "2027-01-05",
+   "slot": "evening",
+   "status": "scheduled",
+   "release": "2027-01-05-evening-seek-and-find",
+   "metricool": {
+    "social": 489629571,
+    "youtube": 489629597
+   },
+   "publishAt": "2027-01-06 02:00 Europe/Amsterdam",
    "attempts": 0
   }
  }
