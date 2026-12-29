@@ -1386,7 +1386,7 @@
   "2026-12-28-loop-thou-hast-been-my-help": {
    "date": "2026-12-28",
    "slot": "loop",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-28-loop-thou-hast-been-my-help",
    "metricool": {
     "social": 476813596,
@@ -1398,7 +1398,7 @@
   "2026-12-28-verse-hitherto-helped": {
    "date": "2026-12-28",
    "slot": "verse",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-28-verse-hitherto-helped",
    "metricool": {
     "social": 476813574,
@@ -1704,6 +1704,42 @@
     "youtube": 489629597
    },
    "publishAt": "2027-01-06 02:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2027-01-06-verse-glory-risen": {
+   "date": "2027-01-06",
+   "slot": "verse",
+   "status": "scheduled",
+   "release": "2027-01-06-verse-glory-risen",
+   "metricool": {
+    "social": 491742105,
+    "youtube": 491742123
+   },
+   "publishAt": "2027-01-06 13:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2027-01-06-loop-kings-to-thy-light": {
+   "date": "2027-01-06",
+   "slot": "loop",
+   "status": "scheduled",
+   "release": "2027-01-06-loop-kings-to-thy-light",
+   "metricool": {
+    "social": 491742147,
+    "youtube": 491742168
+   },
+   "publishAt": "2027-01-06 18:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2027-01-06-evening-light-of-the-world": {
+   "date": "2027-01-06",
+   "slot": "evening",
+   "status": "scheduled",
+   "release": "2027-01-06-evening-light-of-the-world",
+   "metricool": {
+    "social": 491742195,
+    "youtube": 491742210
+   },
+   "publishAt": "2027-01-07 02:00 Europe/Amsterdam",
    "attempts": 0
   }
  }
