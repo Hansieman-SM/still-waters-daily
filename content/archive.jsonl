@@ -194,3 +194,6 @@
 {"date": "2027-01-06", "slot": "verse", "ref": "Isaiah 60:1", "hook": "Is it still dark around you?", "title": "The Glory of the Lord Is Risen Upon Thee", "id": "2027-01-06-verse-glory-risen"}
 {"date": "2027-01-06", "slot": "loop", "ref": "Isaiah 60:3", "hook": "Following a light today?", "title": "Kings to the Brightness of Thy Rising", "id": "2027-01-06-loop-kings-to-thy-light"}
 {"date": "2027-01-06", "slot": "evening", "ref": "Matthew 5:14", "hook": "Feel too small to shine?", "title": "Ye Are the Light of the World", "id": "2027-01-06-evening-light-of-the-world"}
+{"date": "2027-01-07", "slot": "verse", "ref": "Psalm 119:105", "hook": "Light for just the next step", "title": "And a Light Unto My Path", "id": "2027-01-07-verse-light-unto-my-path"}
+{"date": "2027-01-07", "slot": "loop", "ref": "Psalm 119:130", "hook": "When you need understanding", "title": "The Entrance of Thy Words Giveth Light", "id": "2027-01-07-loop-entrance-of-thy-words"}
+{"date": "2027-01-07", "slot": "evening", "ref": "Psalm 37:23", "hook": "Just one step at a time", "title": "He Delighteth in His Way", "id": "2027-01-07-evening-one-step-tonight"}
