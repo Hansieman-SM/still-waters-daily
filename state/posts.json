@@ -1480,10 +1480,15 @@
    "release": "2026-12-30-evening-letting-go-of-this-year",
    "metricool": {
     "social": 480114249,
-    "youtube": 480114271
+    "youtube": 495829026,
+    "previousYoutube": [
+     480114271
+    ]
    },
    "publishAt": "2026-12-31 02:00 Europe/Amsterdam",
-   "attempts": 0
+   "attempts": 1,
+   "youtubeRetryAt": "2026-12-31 11:15 Europe/Amsterdam",
+   "lastError": "YouTube quota exceeded (Video Uploads per day)"
   },
   "2026-12-31-verse-number-our-days": {
    "date": "2026-12-31",
