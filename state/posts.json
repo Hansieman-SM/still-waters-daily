@@ -1452,7 +1452,7 @@
   "2026-12-30-verse-press-toward-the-mark": {
    "date": "2026-12-30",
    "slot": "verse",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-30-verse-press-toward-the-mark",
    "metricool": {
     "social": 480113717,
@@ -1464,7 +1464,7 @@
   "2026-12-30-loop-faint-not": {
    "date": "2026-12-30",
    "slot": "loop",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-30-loop-faint-not",
    "metricool": {
     "social": 480114202,
@@ -1787,6 +1787,42 @@
     "youtube": 493787215
    },
    "publishAt": "2027-01-08 02:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2027-01-08-verse-only-believe": {
+   "date": "2027-01-08",
+   "slot": "verse",
+   "status": "scheduled",
+   "release": "2027-01-08-verse-only-believe",
+   "metricool": {
+    "social": 495833275,
+    "youtube": 495833562
+   },
+   "publishAt": "2027-01-08 13:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2027-01-08-loop-see-the-glory": {
+   "date": "2027-01-08",
+   "slot": "loop",
+   "status": "scheduled",
+   "release": "2027-01-08-loop-see-the-glory",
+   "metricool": {
+    "social": 495833582,
+    "youtube": 495833749
+   },
+   "publishAt": "2027-01-08 18:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2027-01-08-evening-help-my-unbelief": {
+   "date": "2027-01-08",
+   "slot": "evening",
+   "status": "scheduled",
+   "release": "2027-01-08-evening-help-my-unbelief",
+   "metricool": {
+    "social": 495833606,
+    "youtube": 495833759
+   },
+   "publishAt": "2027-01-09 02:00 Europe/Amsterdam",
    "attempts": 0
   }
  }
