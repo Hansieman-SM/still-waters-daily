@@ -1476,7 +1476,7 @@
   "2026-12-30-evening-letting-go-of-this-year": {
    "date": "2026-12-30",
    "slot": "evening",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-30-evening-letting-go-of-this-year",
    "metricool": {
     "social": 480114249,
@@ -1488,7 +1488,8 @@
    "publishAt": "2026-12-31 02:00 Europe/Amsterdam",
    "attempts": 1,
    "youtubeRetryAt": "2026-12-31 11:15 Europe/Amsterdam",
-   "lastError": "YouTube quota exceeded (Video Uploads per day)"
+   "lastError": "YouTube quota exceeded (Video Uploads per day)",
+   "youtubeUrl": "https://www.youtube.com/shorts/uaEWmuKpUUU"
   },
   "2026-12-31-verse-number-our-days": {
    "date": "2026-12-31",
