@@ -1861,6 +1861,17 @@
    },
    "publishAt": "2027-01-10 02:00 Europe/Amsterdam",
    "attempts": 0
+  },
+  "2027-01-10-long-psalm-27": {
+   "date": "2027-01-10",
+   "slot": "long",
+   "status": "scheduled",
+   "release": "2027-01-10-long-psalm-27",
+   "metricool": {
+    "youtube": 497492739
+   },
+   "publishAt": "2027-01-11 03:00 Europe/Amsterdam",
+   "attempts": 0
   }
  }
 }
