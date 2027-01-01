@@ -1494,7 +1494,7 @@
   "2026-12-31-verse-number-our-days": {
    "date": "2026-12-31",
    "slot": "verse",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-31-verse-number-our-days",
    "metricool": {
     "social": 482056063,
@@ -1506,7 +1506,7 @@
   "2026-12-31-loop-going-out-coming-in": {
    "date": "2026-12-31",
    "slot": "loop",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-31-loop-going-out-coming-in",
    "metricool": {
     "social": 482056642,
@@ -1518,7 +1518,7 @@
   "2026-12-31-evening-my-times-in-his-hand": {
    "date": "2026-12-31",
    "slot": "evening",
-   "status": "scheduled",
+   "status": "published",
    "release": "2026-12-31-evening-my-times-in-his-hand",
    "metricool": {
     "social": 482057132,
@@ -1824,6 +1824,42 @@
     "youtube": 495833759
    },
    "publishAt": "2027-01-09 02:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2027-01-09-verse-the-faithful-god": {
+   "date": "2027-01-09",
+   "slot": "verse",
+   "status": "scheduled",
+   "release": "2027-01-09-verse-the-faithful-god",
+   "metricool": {
+    "social": 497485876,
+    "youtube": 497485895
+   },
+   "publishAt": "2027-01-09 13:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2027-01-09-loop-unto-the-clouds": {
+   "date": "2027-01-09",
+   "slot": "loop",
+   "status": "scheduled",
+   "release": "2027-01-09-loop-unto-the-clouds",
+   "metricool": {
+    "social": 497486262,
+    "youtube": 497486282
+   },
+   "publishAt": "2027-01-09 18:00 Europe/Amsterdam",
+   "attempts": 0
+  },
+  "2027-01-09-evening-he-abideth-faithful": {
+   "date": "2027-01-09",
+   "slot": "evening",
+   "status": "scheduled",
+   "release": "2027-01-09-evening-he-abideth-faithful",
+   "metricool": {
+    "social": 497486472,
+    "youtube": 497486496
+   },
+   "publishAt": "2027-01-10 02:00 Europe/Amsterdam",
    "attempts": 0
   }
  }
