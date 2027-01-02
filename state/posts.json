@@ -1530,7 +1530,7 @@
   "2027-01-01-verse-a-new-thing": {
    "date": "2027-01-01",
    "slot": "verse",
-   "status": "scheduled",
+   "status": "published",
    "release": "2027-01-01-verse-a-new-thing",
    "metricool": {
     "social": 483941599,
@@ -1546,15 +1546,20 @@
    "release": "2027-01-01-evening-all-things-new",
    "metricool": {
     "social": 483942020,
-    "youtube": 483942030
+    "youtube": 499163795,
+    "previousYoutube": [
+     483942030
+    ]
    },
    "publishAt": "2027-01-02 02:00 Europe/Amsterdam",
-   "attempts": 0
+   "attempts": 1,
+   "youtubeRetryAt": "2027-01-02 11:15 Europe/Amsterdam",
+   "lastError": "YouTube quota exceeded (Video Uploads per day)"
   },
   "2027-01-01-loop-new-every-morning": {
    "date": "2027-01-01",
    "slot": "loop",
-   "status": "scheduled",
+   "status": "published",
    "release": "2027-01-01-loop-new-every-morning",
    "metricool": {
     "social": 483946980,
