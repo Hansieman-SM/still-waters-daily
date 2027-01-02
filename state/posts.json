@@ -1542,7 +1542,7 @@
   "2027-01-01-evening-all-things-new": {
    "date": "2027-01-01",
    "slot": "evening",
-   "status": "scheduled",
+   "status": "published",
    "release": "2027-01-01-evening-all-things-new",
    "metricool": {
     "social": 483942020,
@@ -1554,7 +1554,8 @@
    "publishAt": "2027-01-02 02:00 Europe/Amsterdam",
    "attempts": 1,
    "youtubeRetryAt": "2027-01-02 11:15 Europe/Amsterdam",
-   "lastError": "YouTube quota exceeded (Video Uploads per day)"
+   "lastError": "YouTube quota exceeded (Video Uploads per day)",
+   "youtubeUrl": "https://www.youtube.com/shorts/5me3yTB5o60"
   },
   "2027-01-01-loop-new-every-morning": {
    "date": "2027-01-01",
